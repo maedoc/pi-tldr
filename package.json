@@ -1,0 +1,9 @@
+{
+  "name": "pi-tldr",
+  "version": "1.0.0",
+  "description": "TLDR mode for pi — toggle compact responses for small screens",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
